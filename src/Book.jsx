@@ -6,7 +6,7 @@ const Book = (props) => {
       <span className='number'>#{numero + 1}</span>
       <img src={img} alt={title} />
       <h2>{title}</h2>
-      <button onClick={() => getBook(id)}>Hallar</button>
+      <button onClick={() => getBook(id)}>Troba</button>
       <h4>{author}</h4>
     </article>
   );
